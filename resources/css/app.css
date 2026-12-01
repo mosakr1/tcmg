@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+    /* Brand & Surface Colors */
+    --color-bg-canvas: #0b1221;
+    --color-bg-card: #121d33;
+    --color-bg-sidebar: #10192e;
+    --color-bg-card-hover: #172440;
+    --color-border-subtle: #1e2d4a;
+
+    /* Accent & Chart Colors */
+    --color-accent-gold: #9a6b2f;
+    --color-accent-crimson: #8b2635;
+    --color-accent-blue: #5b8fb9;
+    --color-accent-navy: #0f172a;
+    --color-accent-badge: #4f46e5;
+
+    /* Text Colors */
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #94a3b8;
+    --color-text-muted: #64748b;
+
+    /* Font Family */
+    --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+        background-color: var(--color-bg-canvas);
+        color: var(--color-text-primary);
+    }
+
+    body {
+        background-color: var(--color-bg-canvas);
+        color: var(--color-text-primary);
+        overflow-x: hidden;
+    }
+}
